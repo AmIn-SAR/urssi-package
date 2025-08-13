@@ -1,0 +1,4 @@
+site_name: AMin Docs hi
+site_url: 'https://github.com/AmIn-SAR/urssi-package'
+theme:
+ name: material 
